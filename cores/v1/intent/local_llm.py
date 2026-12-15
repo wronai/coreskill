@@ -18,7 +18,7 @@ except ImportError:
 # Load intent configuration from system.json
 _INTENT_CONFIG = {
     "local_llm_models": get_config_value("intent.local_llm_models", [
-        "qwen3:4b", "qwen2.5:3b", "qwen2.5-coder:3b",
+        "qwen3.5:4b", "qwen3:4b", "qwen2.5:3b",
         "gemma3:4b", "phi4-mini", "llama3.2:3b"
     ]),
 }
